@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "PAL_Console")(type "KiCad")(uri "${KIPRJMOD}/PAL_Console.kicad_sym")(options "")(descr "Console symbols")))

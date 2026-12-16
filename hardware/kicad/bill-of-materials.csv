@@ -1,0 +1,262 @@
+Ref,Value / part,Sheet,Footprint reference,Notes,Source
+XO1,14.318 MHz,game-fpga,Oscillator:Oscillator_SMD_SeikoEpson_SG8002CA-4Pin_7.0x5.0mm,Eagle package 7.0X5.08_KXO-(V)97,FPGA-DENDY Lattice
+XO2,17.734475 MHz LVCMOS 3.3 V,game-fpga,Oscillator:Oscillator_SMD_SeikoEpson_SG8002CA-4Pin_7.0x5.0mm,Eagle package 2.5X2.0_KXO-V95. Stock author BOM uses nominal 17.734 MHz. Verify actual programmed frequency.,FPGA-DENDY Lattice
+C34,100uF,power,Capacitor_SMD:CP_Elec_5x5.3,Eagle package 153CLV-0505,FPGA-DENDY Lattice
+C35,0.1uF,power,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C36,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C2,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C23,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C29,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C30,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C27,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C28,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C18,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C17,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C16,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C19,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C20,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C21,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C22,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C38,1000,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C40,1000,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+R6,51,game-fpga,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R7,51,game-fpga,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+C39,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C37,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+U4,SN74LVCH16T245DGGR,game-bus,Package_SO:TSSOP-48_6.1x12.5mm_P0.5mm,Eagle package SOP50P810X120-48N,FPGA-DENDY Lattice
+U5,SN74LVCH16T245DGGR,game-bus,Package_SO:TSSOP-48_6.1x12.5mm_P0.5mm,Eagle package SOP50P810X120-48N,FPGA-DENDY Lattice
+U10,THS7374IPWR,video,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Eagle package SOP65P640X120-14N,FPGA-DENDY Lattice
+R15,750,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R16,124,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R14,287,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+J9,BYPASS,video,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Eagle package JP1,FPGA-DENDY Lattice
+R41,4.7k,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+C41,0.1uF,video,Capacitor_SMD:C_0603_1608Metric,Eagle package C0603,FPGA-DENDY Lattice
+R39,75,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R37,75,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R40,75,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R38,75,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+C42,22uF,video,Capacitor_SMD:C_0603_1608Metric,Eagle package C0603,FPGA-DENDY Lattice
+R34,"1,1k",video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R35,510,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+JP1,AV_OUT,video,Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical,Eagle package 1X09,FPGA-DENDY Lattice
+LED2,GNL-1206YC,video,LED_SMD:LED_1206_3216Metric,Eagle package SML1206,FPGA-DENDY Lattice
+R5,1.2k,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+VR2,LD1117AS33TR,power,Package_TO_SOT_SMD:SOT-223-3_TabPin2,Eagle package SOT230P700X180-4N,FPGA-DENDY Lattice
+R22,2k,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R20,2k,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R19,2k,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+RN1,33,game-bus,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+RN2,33,game-bus,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+U9,SN74LVC2G34DBVR,game-bus,Package_TO_SOT_SMD:SOT-23-6,Eagle package SOT-23-6,FPGA-DENDY Lattice
+U7,SN74LVC2G04DBVR,power,Package_TO_SOT_SMD:SOT-23-6,Eagle package SOT-23-6,FPGA-DENDY Lattice
+JP3,#RESET,power,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Eagle package JP4Q,FPGA-DENDY Lattice
+C14,1uF,power,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C33,0.1uF,power,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C32,0.1uF,power,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C31,100uF,power,Capacitor_SMD:CP_Elec_5x5.3,Eagle package 153CLV-0505,FPGA-DENDY Lattice
+C6,0.1uF,game-bus,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C5,0.1uF,game-bus,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C4,0.1uF,game-bus,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C7,0.1uF,game-bus,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C10,0.1uF,game-bus,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C11,0.1uF,game-bus,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C9,0.1uF,game-bus,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C8,0.1uF,game-bus,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C12,0.1uF,game-bus,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C13,0.1uF,game-bus,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+R36,10,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+C1,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+U1,LCMXO2-4000HC-4TG144C,game-fpga,Package_QFP:TQFP-144_20x20mm_P0.5mm,Eagle package TQFP144,FPGA-DENDY Lattice
+U16,OPA2134,audio,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Eagle package SO08,FPGA-DENDY Lattice
+C46,10uF,audio,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C47,10uF,audio,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+R49,1k,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R50,1k,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R46,1k,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R51,1k,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R47,10k,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R52,10k,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R48,10,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R53,10,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+C48,0.1uF,audio,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C49,10uF,audio,Capacitor_SMD:CP_Elec_5x5.3,Eagle package 153CLV-0505,FPGA-DENDY Lattice
+C50,0.1uF,audio,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C51,10uF,audio,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+R26,1k,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R25,2k,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R29,4k7,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R30,2k,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R31,1k5,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R28,2k2,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+RN20,4k7,audio,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+C43,0.1uF,control,Capacitor_SMD:C_0603_1608Metric,Eagle package C0603,FPGA-DENDY Lattice
+RN13,2k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+R17,1k,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R18,1k,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+RN14,1k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+RN12,2k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+R1,10,game-bus,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R3,4k7,game-bus,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+C24,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C25,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+C26,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+JP4,PALSEL0,game-fpga,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Eagle package JP4Q,FPGA-DENDY Lattice
+JP5,PALSEL1,game-fpga,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Eagle package JP4Q,FPGA-DENDY Lattice
+JP6,PALSEL2,game-fpga,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Eagle package JP4Q,FPGA-DENDY Lattice
+LED1,GNL-1206YC,power,LED_SMD:LED_1206_3216Metric,Eagle package SML1206,FPGA-DENDY Lattice
+R4,1.2k,power,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R2,4k7,power,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+RN9,2k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+RN10,1k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+RN11,2k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+R12,750,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R13,124,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R11,287,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+RN6,2k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+RN7,1k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+RN8,2k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+R9,750,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R10,124,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R8,287,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+RN3,2k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+RN4,1k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+RN5,2k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+R32,39k,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R33,20k,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+JP7,CS/CO,video,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Eagle package JP2W. Fit 2-3 for composite sync. Scope on 75 ohm load.,FPGA-DENDY Lattice
+RN15,2k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+RN16,1k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+R21,1k,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+RN18,2k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+R23,1k,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+R24,1k,video,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+RN19,1k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+RN17,2k,video,Resistor_SMD:R_Array_Convex_4x0603,Eagle package 0603-ARC,FPGA-DENDY Lattice
+R27,4k7,audio,Resistor_SMD:R_0805_2012Metric,Eagle package R0805,FPGA-DENDY Lattice
+C3,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+JP2,/PAL,game-fpga,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Eagle package JP4Q. JP2 closed and JP9 open selects PAL.,FPGA-DENDY Lattice
+JP9,/DENDY,game-fpga,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Eagle package JP4Q. JP2 closed and JP9 open selects PAL.,FPGA-DENDY Lattice
+C52,10uF,audio,Capacitor_SMD:CP_Elec_5x5.3,Eagle package 153CLV-0505,FPGA-DENDY Lattice
+C15,0.1uF,game-fpga,Capacitor_SMD:C_0805_2012Metric,Eagle package C0805,FPGA-DENDY Lattice
+U2,SN74LS373DW,game-bus,Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm,Eagle package SO20W,FPGA-DENDY Lattice
+U6,74LVC1G04GV,game-bus,Package_TO_SOT_SMD:SOT-353_SC-70-5,Eagle package SOT95P275X110-5N,FPGA-DENDY Lattice
+U3,"74LVC4245APW,118",game-bus,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,5 V A port accepts 2.0 V TTL-high inputs. Verify read/write direction on the scope.,Console reference
+U17,"74LVC4245APW,118",game-bus,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,5 V A port accepts 2.0 V TTL-high inputs. Verify read/write direction on the scope.,Console reference
+U18,SN74LVC1G04DBVR,game-bus,Package_TO_SOT_SMD:SOT-23-5,,Console reference
+C60,100n,game-bus,Capacitor_SMD:C_0603_1608Metric,,Console reference
+C61,100n,game-bus,Capacitor_SMD:C_0603_1608Metric,,Console reference
+C62,100n,game-bus,Capacitor_SMD:C_0603_1608Metric,,Console reference
+U19,SN74AHCT125PWR,game-bus,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,TTL-input 5 V buffer for the four FPGA outputs.,Console reference
+C63,100n,game-bus,Capacitor_SMD:C_0603_1608Metric,,Console reference
+U20,"74AHCT240PW,118",control,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,TTL thresholds on the FPGA-driven M2 and read strobes. One group per controller.,Console reference
+C64,100n,control,Capacitor_SMD:C_0603_1608Metric,,Console reference
+J101,GNI06700 upright NES slot,cartridge,PAL_Console:NES_Cart_72_2.50mm,Both sockets share 5 V. The switch matrix disconnects every gameplay signal on the inactive socket.,Console reference
+J102,Internal NES mapper cartridge socket,cartridge,PAL_Console:NES_Cart_72_2.50mm,Both sockets share 5 V. The switch matrix disconnects every gameplay signal on the inactive socket.,Console reference
+C101,100n,cartridge,Capacitor_SMD:C_0603_1608Metric,,Console reference
+C111,10u,cartridge,Capacitor_SMD:C_0805_2012Metric,,Console reference
+C102,100n,cartridge,Capacitor_SMD:C_0603_1608Metric,,Console reference
+C112,10u,cartridge,Capacitor_SMD:C_0805_2012Metric,,Console reference
+J103,Mapper service link,cartridge,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,"3.3 V, SPI to future internal mapper module. Fit dedicated cable only to a compatible internal module.",Console reference
+J104,Optional cartridge clock,cartridge,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"Optional buffered 5 V 26.601712 MHz source, phase-referenced to the PAL master. Leave open for initial tests and scope before use.",Console reference
+R104,100k,cartridge,Resistor_SMD:R_0603_1608Metric,Defines a low if the optional PAL clock is absent.,Console reference
+U101,SN74CB3Q16211DGGR,selection,Package_SO:TSSOP-56_6.1x14mm_P0.5mm,,Console reference
+C121,100n,selection,Capacitor_SMD:C_0603_1608Metric,,Console reference
+U102,SN74CB3Q16211DGGR,selection,Package_SO:TSSOP-56_6.1x14mm_P0.5mm,,Console reference
+C122,100n,selection,Capacitor_SMD:C_0603_1608Metric,,Console reference
+U103,SN74CB3Q16211DGGR,selection,Package_SO:TSSOP-56_6.1x14mm_P0.5mm,,Console reference
+C123,100n,selection,Capacitor_SMD:C_0603_1608Metric,,Console reference
+U104,SN74CB3Q16211DGGR,selection,Package_SO:TSSOP-56_6.1x14mm_P0.5mm,,Console reference
+C124,100n,selection,Capacitor_SMD:C_0603_1608Metric,,Console reference
+U105,SN74CB3Q16211DGGR,selection,Package_SO:TSSOP-56_6.1x14mm_P0.5mm,,Console reference
+C125,100n,selection,Capacitor_SMD:C_0603_1608Metric,,Console reference
+U106,SN74CB3Q16211DGGR,selection,Package_SO:TSSOP-56_6.1x14mm_P0.5mm,,Console reference
+C126,100n,selection,Capacitor_SMD:C_0603_1608Metric,,Console reference
+U107,SN74LVC1G19DBVR,selection,Package_TO_SOT_SMD:SOT-23-6,,Console reference
+R107,10k,selection,Resistor_SMD:R_0603_1608Metric,,Console reference
+R108,10k,selection,Resistor_SMD:R_0603_1608Metric,,Console reference
+R109,10k,selection,Resistor_SMD:R_0603_1608Metric,,Console reference
+R110,10k,selection,Resistor_SMD:R_0603_1608Metric,,Console reference
+C127,100n,selection,Capacitor_SMD:C_0603_1608Metric,,Console reference
+U201,SN74LVC8T245PWR,control,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,,Console reference
+U202,SN74LVC8T245PWR,control,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,,Console reference
+C201,100n,control,Capacitor_SMD:C_0603_1608Metric,,Console reference
+C202,100n,control,Capacitor_SMD:C_0603_1608Metric,,Console reference
+C203,100n,control,Capacitor_SMD:C_0603_1608Metric,,Console reference
+C204,100n,control,Capacitor_SMD:C_0603_1608Metric,,Console reference
+R201,10k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R211,10k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R221,10k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R202,10k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R212,10k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R222,10k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R231,47k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R232,47k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R233,47k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+J201,MachXO2 JTAG,control,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,Use a 3.3 V keyed adapter matched to the programmer. VTREF is sense only.,Console reference
+J202,Pico service JTAG drive,control,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,Logic analyser access on the Pico side. Use the buffered JP201 path for automatic JTAG.,Console reference
+J203,Pico SWD (underside),control,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,Console reference
+U203,SN74LVC125APWR,control,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Console reference
+U204,SN74LVC125APWR,control,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Console reference
+U205,SN74LVC125APWR,control,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Console reference
+U206,SN74LVC125APWR,control,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,,Console reference
+C205,100n,control,Capacitor_SMD:C_0603_1608Metric,,Console reference
+C206,100n,control,Capacitor_SMD:C_0603_1608Metric,,Console reference
+C207,100n,control,Capacitor_SMD:C_0603_1608Metric,,Console reference
+C208,100n,control,Capacitor_SMD:C_0603_1608Metric,,Console reference
+R242,47k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R243,47k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R244,47k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R245,10k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R246,47k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R247,47k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R248,47k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+JP201,AUTO JTAG ENABLE normally open,control,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,Console reference
+U207,Raspberry Pi Pico 2 W,control,Module:RaspberryPi_Pico_W_SMD,Mount module using a verified castellated or socketed carrier. Add TP1-3 pogo or solder lands for native USB and keep the antenna at a nonmetal enclosure edge.,Console reference
+R237,10k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+R238,10k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+SW201,Power,control,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Momentary normally-open front-panel push button,Console reference
+SW202,Pair,control,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Momentary normally-open front-panel push button,Console reference
+R235,1k,control,Resistor_SMD:R_0603_1608Metric,,Console reference
+D201,Status LED,control,LED_SMD:LED_0603_1608Metric,,Console reference
+J301,GCT USB4105-GF-A,usb-sd,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,,Console reference
+R301,5.1k 1%,usb-sd,Resistor_SMD:R_0603_1608Metric,,Console reference
+R302,5.1k 1%,usb-sd,Resistor_SMD:R_0603_1608Metric,,Console reference
+U301,USBLC6-2SC6,usb-sd,Package_TO_SOT_SMD:SOT-23-6,,Console reference
+C301,1u,usb-sd,Capacitor_SMD:C_0603_1608Metric,,Console reference
+J302,Hirose DM3AT-SF-PEJM5,usb-sd,Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5,Confirm CD sense with the switch sample. Use SPI mode and pull unused DAT1/DAT2 high.,Console reference
+R303,47k,usb-sd,Resistor_SMD:R_0603_1608Metric,,Console reference
+R304,47k,usb-sd,Resistor_SMD:R_0603_1608Metric,,Console reference
+R305,47k,usb-sd,Resistor_SMD:R_0603_1608Metric,,Console reference
+R306,47k,usb-sd,Resistor_SMD:R_0603_1608Metric,,Console reference
+R307,47k,usb-sd,Resistor_SMD:R_0603_1608Metric,,Console reference
+R308,10k,usb-sd,Resistor_SMD:R_0603_1608Metric,,Console reference
+C302,100n,usb-sd,Capacitor_SMD:C_0603_1608Metric,,Console reference
+C303,10u,usb-sd,Capacitor_SMD:C_0805_2012Metric,,Console reference
+JP301,BOOTSEL recovery,usb-sd,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,Console reference
+J401,9 V DC centre positive,power,Connector_BarrelJack:BarrelJack_Horizontal,,Console reference
+F401,2 A resettable fuse,power,Fuse:Fuse_1812_4532Metric,,Console reference
+D401,SS34,power,Diode_SMD:D_SMC,,Console reference
+U401,Pololu D24V22F5 #2858,power,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,"Five-pin wiring header to an off-board Pololu #2858, wired by function. PG, EN, VIN, GND, VOUT from header pad 1.",Console reference
+C401,10u 25V,power,Capacitor_SMD:C_1206_3216Metric,,Console reference
+C402,22u 10V,power,Capacitor_SMD:C_1206_3216Metric,,Console reference
+D402,SS14,power,Diode_SMD:D_SMA,ORs the external buck into VSYS. The Pico diode separately connects USB VBUS to VSYS.,Console reference
+U402,TPS22965DSGR,power,Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm,,Console reference
+C403,4.7n start value,power,Capacitor_SMD:C_0603_1608Metric,,Console reference
+C404,1u,power,Capacitor_SMD:C_0603_1608Metric,,Console reference
+R401,100k,power,Resistor_SMD:R_0603_1608Metric,,Console reference
+Q401,AO3401A,power,Package_TO_SOT_SMD:SOT-23,,Console reference
+Q402,2N7002,power,Package_TO_SOT_SMD:SOT-23,,Console reference
+R402,47k,power,Resistor_SMD:R_0603_1608Metric,,Console reference
+Q403,2N7002,power,Package_TO_SOT_SMD:SOT-23,,Console reference
+R403,100k,power,Resistor_SMD:R_0603_1608Metric,,Console reference
+J402,5 V to OSSC v1.8,power,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Qualify total load and startup. For bench runs power OSSC from its own 5 V supply.,Console reference
+J403,Game PCB rail test points,power,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,,Console reference
+R405,4.7k,power,Resistor_SMD:R_0603_1608Metric,Discharges switched rail after shutdown.,Console reference
+R406,4.7k,power,Resistor_SMD:R_0603_1608Metric,Discharges switched rail after shutdown.,Console reference
+R501,4.7k,audio,Resistor_SMD:R_0603_1608Metric,,Console reference
+R502,4.7k,audio,Resistor_SMD:R_0603_1608Metric,,Console reference
+R503,100k,audio,Resistor_SMD:R_0603_1608Metric,,Console reference
+J501,OSSC AV1 SCART plug pin map,video,,Off-board harness. Use input pin numbering at the OSSC. Select AV1 RGBS manually.,Console reference
+J502,RGBS and mono A/V harness,video,Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical,Wire individual video grounds to the OSSC and split pin 9 mono into SCART pins 2 and 6.,Console reference
+M501,OSSC v1.8 scaler module,video,,External module shown at its electrical boundary. Its own HDMI connector reaches the rear panel via an HDMI extension.,Console reference

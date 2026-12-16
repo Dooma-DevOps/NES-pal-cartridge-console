@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PAL console menu · simulation</title>
+  <link rel="stylesheet" href="menu.css">
+  <script src="menu.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="mark" aria-hidden="true"><i></i><i></i><i></i></div>
+    <nav aria-label="Console sections">
+      <button data-view="play" aria-current="page">Play</button>
+      <button data-view="controllers">Controllers</button>
+      <button data-view="storage">Storage</button>
+      <button data-view="system">System</button>
+    </nav>
+    <span id="status" class="status">Controller disconnected</span>
+  </header>
+  <main id="content"></main>
+  <footer><span>↑ ↓ Navigate</span><span>Enter Select</span><span>Esc Back</span><span class="hint">PAL · 50 Hz</span></footer>
+  <dialog aria-labelledby="dialog-title">
+    <form method="dialog">
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-body"></p>
+      <div class="buttons"><button value="cancel">Cancel</button><button id="accept" value="accept">Continue</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
