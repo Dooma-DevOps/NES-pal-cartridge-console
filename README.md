@@ -2,7 +2,7 @@
 
 **Can a new board run original PAL NES cartridges without salvaging rare chips?** This project pairs a Lattice MachXO2 FPGA with a Raspberry Pi Pico 2 W. The FPGA handles processor, graphics and audio logic. The Pico supervises power and slot selection, with wireless input and storage planned.
 
-**Seeking a PCB designer and a prototype sponsor.** The first goal is one physical cartridge, stable PAL timing and a repeatable boot. [See the test plan and budget](docs/first-prototype.md) or open a GitHub issue describing the part you can help with.
+**Suitable for a PCB designer and a prototype sponsor.** The first goal is one physical cartridge, stable PAL timing and a repeatable boot. [See the test plan and budget](docs/first-prototype.md) or open a GitHub issue describing the part you can help with.
 
 ![Graphite enclosure concept with an upright cartridge and a blue illuminated base](design/enclosure/Graphite-top-loader.png)
 
